@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mi Garaje</string>
+    <string name="title_activity_main">Mi Garaje</string>
+    <string name="package_name">com.hectormarrufo.migaraje</string>
+    <string name="custom_url_scheme">com.hectormarrufo.migaraje</string>
+</resources>

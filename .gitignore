@@ -1,0 +1,9 @@
+node_modules/
+dist/
+salida/
+android/.gradle/
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/
+.DS_Store
+*.local
